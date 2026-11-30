@@ -1,0 +1,6 @@
+Migrated the v2 account and history to v3.
+Converted USD 541.31 to EUR 496.14 (fee 0.15%).
+2026-11-30 | account EUR 988.71 | risk per trade EUR 9.89 | red-folder news: JPY 03:05 BOJ Gov Ueda Speaks, CAD 15:30 GDP m/m
+DAX 40 (GER40 CFD): closed today.
+Nasdaq-100 (US100 CFD): traded. no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed). 0 trades, P&L EUR +0.00
+End of day: account EUR 988.71 | deposited EUR 1000 | DAX EUR 976.04 | Nasdaq-100 EUR 1002.45

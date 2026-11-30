@@ -1,0 +1,92 @@
+[
+  {
+    "date": "2026-11-18",
+    "equity_eur": 998.72,
+    "deposited_eur": 1000.0,
+    "dax_eur": 992.09,
+    "nasdaq_eur": 998.64,
+    "trades": 3.0,
+    "cash_eur": 998.72,
+    "cash_usd": 0.0
+  },
+  {
+    "date": "2026-11-19",
+    "equity_eur": 995.25,
+    "deposited_eur": 1000.0,
+    "dax_eur": 976.73,
+    "nasdaq_eur": 973.98,
+    "trades": 3.0,
+    "cash_eur": 995.25,
+    "cash_usd": 0.0
+  },
+  {
+    "date": "2026-11-20",
+    "equity_eur": 995.25,
+    "deposited_eur": 1000.0,
+    "dax_eur": 950.67,
+    "nasdaq_eur": 926.74,
+    "trades": 0.0,
+    "cash_eur": 995.25,
+    "cash_usd": 0.0
+  },
+  {
+    "date": "2026-11-23",
+    "equity_eur": 995.25,
+    "deposited_eur": 1000.0,
+    "dax_eur": 971.38,
+    "nasdaq_eur": 988.5,
+    "trades": 0.0,
+    "cash_eur": 995.25,
+    "cash_usd": 0.0
+  },
+  {
+    "date": "2026-11-24",
+    "equity_eur": 996.97,
+    "deposited_eur": 1000.0,
+    "dax_eur": 959.28,
+    "nasdaq_eur": 965.21,
+    "trades": 6.0,
+    "cash_eur": 496.64,
+    "cash_usd": 548.51
+  },
+  {
+    "date": "2026-11-25",
+    "equity_eur": 993.12,
+    "deposited_eur": 1000.0,
+    "dax_eur": 946.72,
+    "nasdaq_eur": 962.1,
+    "trades": 6.0,
+    "cash_eur": 496.71,
+    "cash_usd": 542.82
+  },
+  {
+    "date": "2026-11-26",
+    "equity_eur": 994.71,
+    "deposited_eur": 1000.0,
+    "dax_eur": 964.87,
+    "nasdaq_eur": 962.1,
+    "trades": 3.0,
+    "cash_eur": 498.3,
+    "cash_usd": 542.82
+  },
+  {
+    "date": "2026-11-27",
+    "equity_eur": 986.6,
+    "deposited_eur": 1000.0,
+    "dax_eur": 976.04,
+    "nasdaq_eur": 985.74,
+    "trades": 6.0,
+    "cash_eur": 492.57,
+    "cash_usd": 541.31
+  },
+  {
+    "date": "2026-11-30",
+    "equity_eur": 978.43,
+    "deposited_eur": 1000.0,
+    "dax_eur": 976.04,
+    "nasdaq_eur": 1002.45,
+    "trades": 1.0,
+    "cash_eur": 978.43,
+    "cash_usd": 0.0
+  }
+]

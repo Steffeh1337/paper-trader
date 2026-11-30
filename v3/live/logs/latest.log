@@ -1,0 +1,7 @@
+Migrated the v2 account and history to v3.
+Converted USD 541.31 to EUR 496.14 (fee 0.15%).
+2026-11-30 | account EUR 988.71 | risk per trade EUR 9.89 | red-folder news: JPY 03:05 BOJ Gov Ueda Speaks, CAD 15:30 GDP m/m
+DAX 40 (GER40 CFD): traded. no red-folder news; 6 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30). 1 trades, P&L EUR -10.28
+  EU 14:40 DAX long 0.2579 @ 25505.61 -> 15:20 25467.26 (stop) -1.04R  EUR -10.28   [swing low 13:30 swept 14:05, MSS 14:10, FVG 14:15]
+Nasdaq-100 (US100 CFD): traded. no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed). 0 trades, P&L EUR +0.00
+End of day: account EUR 978.43 | deposited EUR 1000 | DAX EUR 976.04 | Nasdaq-100 EUR 1002.45

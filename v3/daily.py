@@ -113,10 +113,12 @@ def run(day):
         state["strategy_since"] = day.isoformat()
 
     # benchmarks (the same deposits held in the DAX ETF and in QQQ) and the market calendar
-    etf = C.yahoo_bars(C.yahoo("EXS1.DE", "5d", pause=3.0, tries=4), C.RO).get(day.isoformat())
+    etf_res = C.yahoo("EXS1.DE", "5d", pause=5.0, tries=5)
+    etf = C.yahoo_bars(etf_res, C.RO).get(day.isoformat()) if etf_res else None
     qqq = M.alpaca_ro("QQQ", day.isoformat(), (day + dt.timedelta(days=1)).isoformat()).get(day.isoformat(), [])
     qqq_reg = [b for b in qqq if V2.ny_to_ro(day, "09:30") <= b[0] < V2.ny_to_ro(day, "16:00")]
-    open_mkt = {"DAX": bool(etf), "NAS": len(qqq_reg) >= 30}
+    # a refused Yahoo download is not a holiday: then the DAX price data itself decides
+    open_mkt = {"DAX": bool(etf) or etf_res is None, "NAS": len(qqq_reg) >= 30}
     if not any(open_mkt.values()):
         log("%s: both markets closed (weekend or holiday). Nothing to do." % day)
         return 0
