@@ -27,3 +27,5 @@ date,session,symbol,currency,qty,entry_time,entry,stop,target,exit_time,exit,out
 2026-11-27,US,PYPL,USD,3.0355,17:05,59.01,58.42,60.19,19:55,59.13,flat by close,0.36,0.33,0.2,long,opening-range breakout (v2)
 2026-11-27,US,ADSK,USD,0.6262,17:10,251.38,248.87,256.41,19:55,251.4,flat by close,0.01,0.01,0.01,long,opening-range breakout (v2)
 2026-11-30,EU,DAX,points,0.2579,14:40,25505.61,25467.26,25582.31,15:20,25467.26,stop,-10.28,-10.28,-1.04,long,"swing low 13:30 swept 14:05, MSS 14:10, FVG 14:15"
+2026-12-01,EU,DAX,points,0.2754,12:45,25564.97,25493.14,25708.63,16:05,25493.14,stop,-20.19,-20.19,-1.02,long,"day's low before 10:15 swept 12:00, MSS 12:35, FVG 12:35"
+2026-12-01,EU,DAX,points,0.2078,17:00,25531.1,25435.91,25721.48,17:20,25435.91,stop,-20.09,-20.09,-1.02,long,"swing low 15:45 swept 16:05, MSS 16:50, FVG 16:50"
