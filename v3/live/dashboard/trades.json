@@ -568,5 +568,43 @@
     "R": -1.02,
     "side": "long",
     "setup": "swing low 15:45 swept 16:05, MSS 16:50, FVG 16:50"
+  },
+  {
+    "date": "2026-12-02",
+    "session": "EU",
+    "symbol": "DAX",
+    "currency": "points",
+    "qty": 0.6439,
+    "entry_time": "12:20",
+    "entry": 25600.57,
+    "stop": 25570.47,
+    "target": 25660.77,
+    "exit_time": "12:45",
+    "exit": 25660.77,
+    "outcome": "target",
+    "pnl": 37.79,
+    "pnl_eur": 37.79,
+    "R": 1.95,
+    "side": "long",
+    "setup": "swing low 11:45 swept 12:00, MSS 12:10, FVG 12:10"
+  },
+  {
+    "date": "2026-12-02",
+    "session": "EU",
+    "symbol": "DAX",
+    "currency": "points",
+    "qty": 0.5144,
+    "entry_time": "15:45",
+    "entry": 25747.96,
+    "stop": 25710.29,
+    "target": 25823.3,
+    "exit_time": "16:15",
+    "exit": 25754.97,
+    "outcome": "16:15 rule",
+    "pnl": 2.83,
+    "pnl_eur": 2.83,
+    "R": 0.15,
+    "side": "long",
+    "setup": "swing low 14:15 swept 14:40, MSS 15:30, FVG 15:30"
   }
 ]
