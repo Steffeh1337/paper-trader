@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-02T21:39:34Z",
-    "last_session": "2026-12-02",
+    "last_run_utc": "2026-12-03T21:43:20Z",
+    "last_session": "2026-12-03",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -11,15 +11,15 @@
     "leverage": 20,
     "fx_fee": 0.0015,
     "fees_eur": 1.49,
-    "cash_eur": 1978.77,
+    "cash_eur": 1975.64,
     "cash_usd": 0.0,
-    "news_today": "AUD 02:30 GDP q/q; CHF 09:30 CPI m/m",
-    "eu_switch_date": "2026-12-02",
+    "news_today": "none",
+    "eu_switch_date": "2026-12-03",
     "eu_switch": "on",
-    "eu_why": "no red-folder news; 6 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)",
-    "us_switch_date": "2026-12-02",
+    "eu_why": "no red-folder news; 2 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)",
+    "us_switch_date": "2026-12-03",
     "us_switch": "on",
-    "us_why": "no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed)",
+    "us_why": "no red-folder news; 1 setups. Data: Alpaca QQQ (no CFD feed)",
     "eur_deposited": 2000
   }
 ]

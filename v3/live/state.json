@@ -9,7 +9,8 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "deposits": [
     {
@@ -28,7 +29,7 @@
       "dax_price": 210.60000610351562
     }
   ],
-  "cash_eur": 1978.77,
+  "cash_eur": 1975.64,
   "cash_usd": 0.0,
   "dax_units": 9.40166520511655,
   "qqq_units": 3.308533503337009,
@@ -146,7 +147,7 @@
   "note": "us_shadow seeded from the backtest data (30-minute range, USD balance) for the 20 US sessions before the start",
   "eu_missing_today": 29,
   "last_dax_close": 212.75,
-  "last_qqq_close": 666.21,
+  "last_qqq_close": 672.095,
   "eu_days": [
     "2026-11-18",
     "2026-11-19",
@@ -158,7 +159,8 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "us_days": [
     "2026-11-18",
@@ -170,18 +172,19 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "pending_qqq_eur": 0.0,
   "eu_today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "switch": "on",
-    "why": "no red-folder news; 6 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)"
+    "why": "no red-folder news; 2 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)"
   },
   "us_today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "switch": "on",
-    "why": "no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed)"
+    "why": "no red-folder news; 1 setups. Data: Alpaca QQQ (no CFD feed)"
   },
   "qqq_prev_close": 633.92,
   "qqq_sma20": 666.8615,
@@ -189,6 +192,7 @@
   "v3_days": [
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ]
 }

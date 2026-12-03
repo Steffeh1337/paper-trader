@@ -31,3 +31,4 @@ date,session,symbol,currency,qty,entry_time,entry,stop,target,exit_time,exit,out
 2026-12-01,EU,DAX,points,0.2078,17:00,25531.1,25435.91,25721.48,17:20,25435.91,stop,-20.09,-20.09,-1.02,long,"swing low 15:45 swept 16:05, MSS 16:50, FVG 16:50"
 2026-12-02,EU,DAX,points,0.6439,12:20,25600.57,25570.47,25660.77,12:45,25660.77,target,37.79,37.79,1.95,long,"swing low 11:45 swept 12:00, MSS 12:10, FVG 12:10"
 2026-12-02,EU,DAX,points,0.5144,15:45,25747.96,25710.29,25823.3,16:15,25754.97,16:15 rule,2.83,2.83,0.15,long,"swing low 14:15 swept 14:40, MSS 15:30, FVG 15:30"
+2026-12-03,EU,DAX,points,0.3775,13:10,25806.64,25859.07,25701.78,16:15,25813.42,16:15 rule,-3.13,-3.13,-0.16,short,"swing high 12:05 swept 12:30, MSS 12:55, FVG 12:55"

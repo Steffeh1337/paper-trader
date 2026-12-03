@@ -1,6 +1,5 @@
-2026-12-02 | account EUR 1938.15 | risk per trade EUR 19.38 | red-folder news: AUD 02:30 GDP q/q, CHF 09:30 CPI m/m
-DAX 40 (GER40 CFD): traded. no red-folder news; 6 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30). 2 trades, P&L EUR +40.62
-  EU 12:20 DAX long 0.6439 @ 25600.57 -> 12:45 25660.77 (target) +1.95R  EUR +37.79   [swing low 11:45 swept 12:00, MSS 12:10, FVG 12:10]
-  EU 15:45 DAX long 0.5144 @ 25747.96 -> 16:15 25754.97 (16:15 rule) +0.15R  EUR +2.83   [swing low 14:15 swept 14:40, MSS 15:30, FVG 15:30]
-Nasdaq-100 (US100 CFD): traded. no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed). 0 trades, P&L EUR +0.00
-End of day: account EUR 1978.77 | deposited EUR 2000 | DAX EUR 2000.2 | Nasdaq-100 EUR 2030.38
+2026-12-03 | account EUR 1978.77 | risk per trade EUR 19.79 | red-folder news: none
+DAX 40 (GER40 CFD): traded. no red-folder news; 2 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30). 1 trades, P&L EUR -3.13
+  EU 13:10 DAX short 0.3775 @ 25806.64 -> 16:15 25813.42 (16:15 rule) -0.16R  EUR -3.13   [swing high 12:05 swept 12:30, MSS 12:55, FVG 12:55]
+Nasdaq-100 (US100 CFD): traded. no red-folder news; 1 setups. Data: Alpaca QQQ (no CFD feed). 0 trades, P&L EUR +0.00
+End of day: account EUR 1975.64 | deposited EUR 2000 | DAX EUR 2000.2 | Nasdaq-100 EUR 2053.8
