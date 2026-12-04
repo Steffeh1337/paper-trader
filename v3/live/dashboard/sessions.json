@@ -228,5 +228,25 @@
     "pnl_eur": 0.0,
     "shadow_eur": 0.0,
     "reason": "no red-folder news; 1 setups. Data: Alpaca QQQ (no CFD feed)"
+  },
+  {
+    "date": "2026-12-04",
+    "session": "EU",
+    "status": "sat out",
+    "breakouts": 1.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 0.22,
+    "reason": "red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate"
+  },
+  {
+    "date": "2026-12-04",
+    "session": "US",
+    "status": "sat out",
+    "breakouts": 1.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": -10.12,
+    "reason": "red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate"
   }
 ]
