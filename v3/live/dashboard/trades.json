@@ -625,5 +625,24 @@
     "R": -0.16,
     "side": "short",
     "setup": "swing high 12:05 swept 12:30, MSS 12:55, FVG 12:55"
+  },
+  {
+    "date": "2026-12-07",
+    "session": "US",
+    "symbol": "NAS",
+    "currency": "points",
+    "qty": 10.8431,
+    "entry_time": "20:20",
+    "entry": 643.26,
+    "stop": 641.29,
+    "target": 647.22,
+    "exit_time": "22:55",
+    "exit": 643.39,
+    "outcome": "flat by close",
+    "pnl": 1.14,
+    "pnl_eur": 1.05,
+    "R": 0.05,
+    "side": "long",
+    "setup": "day's low before 20:00 swept 20:00, MSS 20:10, FVG 20:10"
   }
 ]

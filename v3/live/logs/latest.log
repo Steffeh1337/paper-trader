@@ -1,4 +1,5 @@
-2026-12-04 | account EUR 1975.64 | risk per trade EUR 19.76 | red-folder news: CAD 15:30 Employment Change, CAD 15:30 Unemployment Rate, USD 15:30 Average Hourly Earnings m/m, USD 15:30 Non-Farm Employment Change, USD 15:30 Unemployment Rate
-DAX 40 (GER40 CFD): red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate -> sat out. 1 setups; it would have made EUR +0.22 per EUR 1,000. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)
-Nasdaq-100 (US100 CFD): red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate -> sat out. 1 setups; it would have made EUR -10.12 per EUR 1,000. Data: Alpaca QQQ (no CFD feed)
-End of day: account EUR 1975.64 | deposited EUR 2000 | DAX EUR 2008.67 | Nasdaq-100 EUR 2005.06
+2026-12-07 | account EUR 1975.64 | risk per trade EUR 19.76 | red-folder news: EUR 15:30 ECB President-Designate Hernandez de Cos Speaks
+DAX 40 (GER40 CFD): no price data today (Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)).
+Nasdaq-100 (US100 CFD): traded. no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed). 1 trades, P&L EUR +1.05
+  US 20:20 NAS long 10.8431 @ 643.26 -> 22:55 643.39 (flat by close) +0.05R  EUR +1.05   [day's low before 20:00 swept 20:00, MSS 20:10, FVG 20:10]
+End of day: account EUR 1976.69 | deposited EUR 2000 | DAX EUR 2008.67 | Nasdaq-100 EUR 1961.46

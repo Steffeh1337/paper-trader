@@ -1,0 +1,5 @@
+2026-12-07 | account EUR 1975.64 | risk per trade EUR 19.76 | red-folder news: EUR 15:30 ECB President-Designate Hernandez de Cos Speaks
+DAX 40 (GER40 CFD): no price data today (Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)).
+Nasdaq-100 (US100 CFD): traded. no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed). 1 trades, P&L EUR +1.05
+  US 20:20 NAS long 10.8431 @ 643.26 -> 22:55 643.39 (flat by close) +0.05R  EUR +1.05   [day's low before 20:00 swept 20:00, MSS 20:10, FVG 20:10]
+End of day: account EUR 1976.69 | deposited EUR 2000 | DAX EUR 2008.67 | Nasdaq-100 EUR 1961.46
