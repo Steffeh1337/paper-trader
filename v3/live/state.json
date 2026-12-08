@@ -12,7 +12,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "deposits": [
     {
@@ -31,7 +32,7 @@
       "dax_price": 210.60000610351562
     }
   ],
-  "cash_eur": 1976.69,
+  "cash_eur": 1956.62,
   "cash_usd": 0.0,
   "dax_units": 9.40166520511655,
   "qqq_units": 3.308533503337009,
@@ -148,8 +149,8 @@
   ],
   "note": "us_shadow seeded from the backtest data (30-minute range, USD balance) for the 20 US sessions before the start",
   "eu_missing_today": 29,
-  "last_dax_close": 213.64999389648438,
-  "last_qqq_close": 644.13,
+  "last_dax_close": 212.3000030517578,
+  "last_qqq_close": 649.9,
   "eu_days": [
     "2026-11-18",
     "2026-11-19",
@@ -164,7 +165,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "us_days": [
     "2026-11-18",
@@ -179,7 +181,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "pending_qqq_eur": 0.0,
   "eu_today": {
@@ -188,9 +191,9 @@
     "why": "red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate"
   },
   "us_today": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "switch": "on",
-    "why": "no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed)"
+    "why": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)"
   },
   "qqq_prev_close": 633.92,
   "qqq_sma20": 666.8615,
@@ -201,6 +204,7 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ]
 }

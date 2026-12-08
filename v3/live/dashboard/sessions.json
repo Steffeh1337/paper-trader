@@ -268,5 +268,25 @@
     "pnl_eur": 1.05,
     "shadow_eur": 0.53,
     "reason": "no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed)"
+  },
+  {
+    "date": "2026-12-08",
+    "session": "EU",
+    "status": "sat out",
+    "breakouts": 0.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": null,
+    "reason": "no price data (Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30))"
+  },
+  {
+    "date": "2026-12-08",
+    "session": "US",
+    "status": "traded",
+    "breakouts": 3.0,
+    "trades": 1.0,
+    "pnl_eur": -20.07,
+    "shadow_eur": -10.15,
+    "reason": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)"
   }
 ]

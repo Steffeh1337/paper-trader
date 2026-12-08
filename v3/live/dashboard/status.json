@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-07T21:45:49Z",
-    "last_session": "2026-12-07",
+    "last_run_utc": "2026-12-08T21:42:04Z",
+    "last_session": "2026-12-08",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -11,15 +11,15 @@
     "leverage": 20,
     "fx_fee": 0.0015,
     "fees_eur": 1.49,
-    "cash_eur": 1976.69,
+    "cash_eur": 1956.62,
     "cash_usd": 0.0,
-    "news_today": "EUR 15:30 ECB President-Designate Hernandez de Cos Speaks",
+    "news_today": "AUD 05:30 Cash Rate; AUD 05:30 RBA Rate Statement; AUD 06:30 RBA Press Conference",
     "eu_switch_date": "2026-12-04",
     "eu_switch": "off",
     "eu_why": "red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate",
-    "us_switch_date": "2026-12-07",
+    "us_switch_date": "2026-12-08",
     "us_switch": "on",
-    "us_why": "no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed)",
+    "us_why": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)",
     "eur_deposited": 2000
   }
 ]
