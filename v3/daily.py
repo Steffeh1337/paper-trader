@@ -74,8 +74,9 @@ def write_trade(day, t):
         t["outcome"], t["R"], t["pnl"], t["setup"]))
 
 
-def get_bars(inst, rules, day):
-    """(today's bars, previous trading day's bars, source, cfg) for one instrument, or (None, ...) if closed."""
+def get_bars(inst, rules, day, etf_res=None, state=None):
+    """(today's bars, previous trading day's bars, source, cfg) for one instrument, or (None, ...) if closed.
+    DAX without OANDA: Yahoo ^GDAXI; if Yahoo refuses it, the DAX ETF EXS1.DE scaled to DAX points."""
     I = rules["instruments"][inst]
     o = M.oanda_ro(I["oanda"], day - dt.timedelta(days=5), day)
     if o and o["bars"].get(day.isoformat()):
@@ -89,6 +90,16 @@ def get_bars(inst, rules, day):
         data = M.yahoo_dax_ro("5d")
         src = "Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)"
         cfg = M.cfg(rules, inst, "yahoo")
+        state = state if state is not None else {}
+        if data.get(day.isoformat()) and etf_res:
+            r = M.dax_etf_ratio(data, etf_res)            # keep the ETF-to-index ratio current
+            if r:
+                state["dax_per_exs1"] = round(r, 3)
+        elif etf_res:
+            ratio = state.get("dax_per_exs1", M.DAX_PER_EXS1)
+            data = M.etf_dax_ro(etf_res, ratio)
+            src = ("Yahoo EXS1.DE DAX ETF x %.1f (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: "
+                   "approximate)" % ratio)
     else:
         data = M.alpaca_ro(I["alpaca"], (day - dt.timedelta(days=7)).isoformat(), (day + dt.timedelta(days=1)).isoformat())
         src = "Alpaca QQQ (no CFD feed)"
@@ -139,7 +150,7 @@ def run(day):
         if not open_mkt[inst]:
             log("%s: closed today." % I["name"])
             continue
-        bars, prev, src, cfg = get_bars(inst, rules, day)
+        bars, prev, src, cfg = get_bars(inst, rules, day, etf_res, state)
         if not bars:
             log("%s: no price data today (%s)." % (I["name"], src))
             V2.append_csv(V2.SESSIONS_CSV, ["date", "session", "status", "breakouts", "trades", "pnl_eur", "shadow_eur", "reason"],

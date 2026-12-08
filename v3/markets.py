@@ -88,6 +88,36 @@ def yahoo_dax_ro(rng="5d"):
     return {d: [r[:5] for r in rows] for d, rows in C.yahoo_bars(res, C.RO).items()}
 
 
+DAX_PER_EXS1 = 121.4   # DAX points per EUR of EXS1.DE (an accumulating DAX ETF), seeded from 2-3 Dec 2026 prices
+
+
+def etf_dax_ro(etf_res, ratio):
+    """Fallback DAX bars from the iShares Core DAX ETF (EXS1.DE, Xetra 10:00-18:30 Romanian time), scaled to DAX
+    points. The ETF does not trade in every 5-minute bar: a bar without trades is filled flat at the last close,
+    so that a missing bar does not look like a gap (FVG)."""
+    out = {}
+    for d, rows in C.yahoo_bars(etf_res, C.RO).items():
+        have = {r[0]: [round(x * ratio, 2) for x in r[1:5]] for r in rows}
+        t, end, last, bars = dt.datetime.strptime(rows[0][0], "%H:%M"), rows[-1][0], None, []
+        while t.strftime("%H:%M") <= end:
+            k = t.strftime("%H:%M")
+            if k in have:
+                last = have[k][3]
+                bars.append([k] + have[k])
+            elif last is not None:
+                bars.append([k, last, last, last, last])
+            t += dt.timedelta(minutes=5)
+        out[d] = bars
+    return out
+
+
+def dax_etf_ratio(dax_bars, etf_res):
+    """DAX points per EUR of EXS1 on the days both are known (median over matching 5-minute closes), or None."""
+    etf = {(d, r[0]): r[4] for d, rows in C.yahoo_bars(etf_res, C.RO).items() for r in rows}
+    q = sorted(b[4] / etf[(d, b[0])] for d, rows in dax_bars.items() for b in rows if etf.get((d, b[0])))
+    return q[len(q) // 2] if len(q) >= 50 else None
+
+
 def red_folder(day, path):
     """High-impact events on the day (Romanian date) from the ForexFactory weekly calendar feed, cached in path.
     Returns a list of (currency, HH:MM Romanian, title), or None if the calendar is unavailable."""
