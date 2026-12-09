@@ -1,5 +1,4 @@
-2026-12-08 | account EUR 1976.69 | risk per trade EUR 19.77 | red-folder news: AUD 05:30 Cash Rate, AUD 05:30 RBA Rate Statement, AUD 06:30 RBA Press Conference
-DAX 40 (GER40 CFD): no price data today (Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)).
-Nasdaq-100 (US100 CFD): traded. no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed). 1 trades, P&L EUR -20.07
-  US 21:25 NAS long 16.0019 @ 649.3 -> 21:35 647.97 (stop) -1.01R  EUR -20.07   [swing low 20:05 swept 20:20, MSS 21:05, FVG 21:05]
-End of day: account EUR 1956.62 | deposited EUR 2000 | DAX EUR 1995.97 | Nasdaq-100 EUR 1982.5
+2026-12-09 | account EUR 1956.62 | risk per trade EUR 19.57 | red-folder news: NZD 03:00 Official Cash Rate, NZD 03:00 RBNZ Monetary Policy Statement, NZD 03:00 RBNZ Rate Statement, NZD 04:00 RBNZ Press Conference, CAD 16:45 BOC Rate Statement, CAD 16:45 Overnight Rate, CAD 17:30 BOC Press Conference, USD 21:00 Federal Funds Rate, USD 21:00 FOMC Economic Projections, USD 21:00 FOMC Statement, USD 21:30 FOMC Press Conference
+DAX 40 (GER40 CFD): red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference -> sat out. 2 setups; it would have made EUR +19.41 per EUR 1,000. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)
+Nasdaq-100 (US100 CFD): red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference -> sat out. 4 setups; it would have made EUR +0.00 per EUR 1,000. Data: Alpaca QQQ (no CFD feed)
+End of day: account EUR 1956.62 | deposited EUR 2000 | DAX EUR 2012.9 | Nasdaq-100 EUR 1987.58

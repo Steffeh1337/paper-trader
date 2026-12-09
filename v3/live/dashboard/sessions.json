@@ -288,5 +288,25 @@
     "pnl_eur": -20.07,
     "shadow_eur": -10.15,
     "reason": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)"
+  },
+  {
+    "date": "2026-12-09",
+    "session": "EU",
+    "status": "sat out",
+    "breakouts": 2.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 19.41,
+    "reason": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference"
+  },
+  {
+    "date": "2026-12-09",
+    "session": "US",
+    "status": "sat out",
+    "breakouts": 4.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 0.0,
+    "reason": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference"
   }
 ]

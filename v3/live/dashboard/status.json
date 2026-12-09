@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-08T21:42:04Z",
-    "last_session": "2026-12-08",
+    "last_run_utc": "2026-12-09T21:39:55Z",
+    "last_session": "2026-12-09",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -13,13 +13,13 @@
     "fees_eur": 1.49,
     "cash_eur": 1956.62,
     "cash_usd": 0.0,
-    "news_today": "AUD 05:30 Cash Rate; AUD 05:30 RBA Rate Statement; AUD 06:30 RBA Press Conference",
-    "eu_switch_date": "2026-12-04",
+    "news_today": "NZD 03:00 Official Cash Rate; NZD 03:00 RBNZ Monetary Policy Statement; NZD 03:00 RBNZ Rate Statement; NZD 04:00 RBNZ Press Conference; CAD 16:45 BOC Rate Statement; CAD 16:45 Overnight Rate; CAD 17:30 BOC Press Conference; USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference",
+    "eu_switch_date": "2026-12-09",
     "eu_switch": "off",
-    "eu_why": "red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate",
-    "us_switch_date": "2026-12-08",
-    "us_switch": "on",
-    "us_why": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)",
+    "eu_why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference",
+    "us_switch_date": "2026-12-09",
+    "us_switch": "off",
+    "us_why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference",
     "eur_deposited": 2000
   }
 ]

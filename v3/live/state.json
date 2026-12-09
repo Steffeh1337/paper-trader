@@ -13,7 +13,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "deposits": [
     {
@@ -149,8 +150,8 @@
   ],
   "note": "us_shadow seeded from the backtest data (30-minute range, USD balance) for the 20 US sessions before the start",
   "eu_missing_today": 29,
-  "last_dax_close": 212.3000030517578,
-  "last_qqq_close": 649.9,
+  "last_dax_close": 214.10000610351562,
+  "last_qqq_close": 653.61,
   "eu_days": [
     "2026-11-18",
     "2026-11-19",
@@ -166,7 +167,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "us_days": [
     "2026-11-18",
@@ -182,18 +184,19 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "pending_qqq_eur": 0.0,
   "eu_today": {
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "switch": "off",
-    "why": "red-folder news: USD 15:30 Average Hourly Earnings m/m; USD 15:30 Non-Farm Employment Change; USD 15:30 Unemployment Rate"
+    "why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference"
   },
   "us_today": {
-    "date": "2026-12-08",
-    "switch": "on",
-    "why": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)"
+    "date": "2026-12-09",
+    "switch": "off",
+    "why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference"
   },
   "qqq_prev_close": 633.92,
   "qqq_sma20": 666.8615,
@@ -205,6 +208,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
-  ]
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "dax_per_exs1": 121.372
 }
