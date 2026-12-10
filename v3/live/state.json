@@ -14,7 +14,8 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "deposits": [
     {
@@ -150,8 +151,8 @@
   ],
   "note": "us_shadow seeded from the backtest data (30-minute range, USD balance) for the 20 US sessions before the start",
   "eu_missing_today": 29,
-  "last_dax_close": 214.10000610351562,
-  "last_qqq_close": 653.61,
+  "last_dax_close": 210.85000610351562,
+  "last_qqq_close": 632.21,
   "eu_days": [
     "2026-11-18",
     "2026-11-19",
@@ -168,7 +169,8 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "us_days": [
     "2026-11-18",
@@ -185,18 +187,19 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "pending_qqq_eur": 0.0,
   "eu_today": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "switch": "off",
-    "why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference"
+    "why": "red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y"
   },
   "us_today": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "switch": "off",
-    "why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference"
+    "why": "red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y"
   },
   "qqq_prev_close": 633.92,
   "qqq_sma20": 666.8615,
@@ -209,7 +212,8 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "dax_per_exs1": 121.372
 }

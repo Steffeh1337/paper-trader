@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-09T21:39:55Z",
-    "last_session": "2026-12-09",
+    "last_run_utc": "2026-12-10T21:40:50Z",
+    "last_session": "2026-12-10",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -13,13 +13,13 @@
     "fees_eur": 1.49,
     "cash_eur": 1956.62,
     "cash_usd": 0.0,
-    "news_today": "NZD 03:00 Official Cash Rate; NZD 03:00 RBNZ Monetary Policy Statement; NZD 03:00 RBNZ Rate Statement; NZD 04:00 RBNZ Press Conference; CAD 16:45 BOC Rate Statement; CAD 16:45 Overnight Rate; CAD 17:30 BOC Press Conference; USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference",
-    "eu_switch_date": "2026-12-09",
+    "news_today": "CHF 10:30 SNB Monetary Policy Assessment; CHF 10:30 SNB Policy Rate; CHF 11:00 SNB Press Conference; USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y",
+    "eu_switch_date": "2026-12-10",
     "eu_switch": "off",
-    "eu_why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference",
-    "us_switch_date": "2026-12-09",
+    "eu_why": "red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y",
+    "us_switch_date": "2026-12-10",
     "us_switch": "off",
-    "us_why": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference",
+    "us_why": "red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y",
     "eur_deposited": 2000
   }
 ]

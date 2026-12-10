@@ -30,3 +30,5 @@ date,session,status,breakouts,trades,pnl_eur,shadow_eur,reason
 2026-12-08,US,traded,3,1,-20.07,-10.15,no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)
 2026-12-09,EU,sat out,2,0,0.0,19.41,red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference
 2026-12-09,US,sat out,4,0,0.0,0,red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference
+2026-12-10,EU,sat out,8,0,0.0,5.57,red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y
+2026-12-10,US,sat out,0,0,0.0,0,red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y

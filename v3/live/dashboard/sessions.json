@@ -308,5 +308,25 @@
     "pnl_eur": 0.0,
     "shadow_eur": 0.0,
     "reason": "red-folder news: USD 21:00 Federal Funds Rate; USD 21:00 FOMC Economic Projections; USD 21:00 FOMC Statement; USD 21:30 FOMC Press Conference"
+  },
+  {
+    "date": "2026-12-10",
+    "session": "EU",
+    "status": "sat out",
+    "breakouts": 8.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 5.57,
+    "reason": "red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y"
+  },
+  {
+    "date": "2026-12-10",
+    "session": "US",
+    "status": "sat out",
+    "breakouts": 0.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 0.0,
+    "reason": "red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y"
   }
 ]
