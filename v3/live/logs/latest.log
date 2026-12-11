@@ -1,4 +1,5 @@
-2026-12-10 | account EUR 1956.62 | risk per trade EUR 19.57 | red-folder news: CHF 10:30 SNB Monetary Policy Assessment, CHF 10:30 SNB Policy Rate, CHF 11:00 SNB Press Conference, USD 15:30 Core CPI m/m, USD 15:30 Core CPI y/y, USD 15:30 CPI m/m, USD 15:30 CPI y/y
-DAX 40 (GER40 CFD): red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y -> sat out. 8 setups; it would have made EUR +5.57 per EUR 1,000. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)
-Nasdaq-100 (US100 CFD): red-folder news: USD 15:30 Core CPI m/m; USD 15:30 Core CPI y/y; USD 15:30 CPI m/m; USD 15:30 CPI y/y -> sat out. 0 setups; it would have made EUR +0.00 per EUR 1,000. Data: Alpaca QQQ (no CFD feed)
-End of day: account EUR 1956.62 | deposited EUR 2000 | DAX EUR 1982.34 | Nasdaq-100 EUR 1926.94
+2026-12-11 | account EUR 1956.62 | risk per trade EUR 19.57 | red-folder news: GBP 09:00 GDP m/m
+DAX 40 (GER40 CFD): traded. no red-folder news; 1 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30). 1 trades, P&L EUR -20.02
+  EU 17:30 DAX short 0.3033 @ 25138.55 -> 17:50 25203.08 (stop) -1.02R  EUR -20.02   [swing high 15:55 swept 16:10, MSS 16:55, FVG 16:55]
+Nasdaq-100 (US100 CFD): traded. no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed). 0 trades, P&L EUR +0.00
+End of day: account EUR 1936.6 | deposited EUR 2000 | DAX EUR 1959.78 | Nasdaq-100 EUR 1957.57
