@@ -1,0 +1,4 @@
+2026-12-14 | account EUR 1936.60 | risk per trade EUR 19.37 | red-folder news: CAD 15:30 CPI m/m, CAD 15:30 Median CPI y/y, CAD 15:30 Trimmed CPI y/y
+DAX 40 (GER40 CFD): traded. no red-folder news; 1 setups. Data: Yahoo EXS1.DE DAX ETF x 121.4 (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: approximate). 0 trades, P&L EUR +0.00
+Nasdaq-100 (US100 CFD): traded. no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed). 0 trades, P&L EUR +0.00
+End of day: account EUR 1936.6 | deposited EUR 2000 | DAX EUR 1964.01 | Nasdaq-100 EUR 1943.68
