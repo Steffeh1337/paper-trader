@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-14T21:40:57Z",
-    "last_session": "2026-12-14",
+    "last_run_utc": "2026-12-15T21:40:07Z",
+    "last_session": "2026-12-15",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -13,13 +13,13 @@
     "fees_eur": 1.49,
     "cash_eur": 1936.6,
     "cash_usd": 0.0,
-    "news_today": "CAD 15:30 CPI m/m; CAD 15:30 Median CPI y/y; CAD 15:30 Trimmed CPI y/y",
-    "eu_switch_date": "2026-12-14",
-    "eu_switch": "on",
-    "eu_why": "no red-folder news; 1 setups. Data: Yahoo EXS1.DE DAX ETF x 121.4 (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: approximate)",
-    "us_switch_date": "2026-12-14",
-    "us_switch": "on",
-    "us_why": "no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed)",
+    "news_today": "GBP 09:00 Unemployment Rate; USD 15:30 Core PPI m/m; USD 15:30 PPI m/m",
+    "eu_switch_date": "2026-12-15",
+    "eu_switch": "off",
+    "eu_why": "red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m",
+    "us_switch_date": "2026-12-15",
+    "us_switch": "off",
+    "us_why": "red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m",
     "eur_deposited": 2000
   }
 ]
