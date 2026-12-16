@@ -18,7 +18,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "deposits": [
     {
@@ -154,8 +155,8 @@
   ],
   "note": "us_shadow seeded from the backtest data (30-minute range, USD balance) for the 20 US sessions before the start",
   "eu_missing_today": 29,
-  "last_dax_close": 207.14999389648438,
-  "last_qqq_close": 626.38,
+  "last_dax_close": 204.5,
+  "last_qqq_close": 639.02,
   "eu_days": [
     "2026-11-18",
     "2026-11-19",
@@ -176,7 +177,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "us_days": [
     "2026-11-18",
@@ -197,18 +199,19 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "pending_qqq_eur": 0.0,
   "eu_today": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "switch": "off",
-    "why": "red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m"
+    "why": "red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m"
   },
   "us_today": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "switch": "off",
-    "why": "red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m"
+    "why": "red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m"
   },
   "qqq_prev_close": 633.92,
   "qqq_sma20": 666.8615,
@@ -225,7 +228,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
-  "dax_per_exs1": 121.372
+  "dax_per_exs1": 121.376
 }

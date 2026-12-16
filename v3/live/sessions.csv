@@ -38,3 +38,5 @@ date,session,status,breakouts,trades,pnl_eur,shadow_eur,reason
 2026-12-14,US,traded,0,0,0,0,no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed)
 2026-12-15,EU,sat out,7,0,0.0,9.42,red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m
 2026-12-15,US,sat out,2,0,0.0,4.6,red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m
+2026-12-16,EU,sat out,3,0,0.0,1.2,red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m
+2026-12-16,US,sat out,1,0,0.0,0,red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m

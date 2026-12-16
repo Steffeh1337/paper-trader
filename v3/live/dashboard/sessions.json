@@ -388,5 +388,25 @@
     "pnl_eur": 0.0,
     "shadow_eur": 4.6,
     "reason": "red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m"
+  },
+  {
+    "date": "2026-12-16",
+    "session": "EU",
+    "status": "sat out",
+    "breakouts": 3.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 1.2,
+    "reason": "red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m"
+  },
+  {
+    "date": "2026-12-16",
+    "session": "US",
+    "status": "sat out",
+    "breakouts": 1.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 0.0,
+    "reason": "red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m"
   }
 ]
