@@ -40,3 +40,5 @@ date,session,status,breakouts,trades,pnl_eur,shadow_eur,reason
 2026-12-15,US,sat out,2,0,0.0,4.6,red-folder news: USD 15:30 Core PPI m/m; USD 15:30 PPI m/m
 2026-12-16,EU,sat out,3,0,0.0,1.2,red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m
 2026-12-16,US,sat out,1,0,0.0,0,red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m
+2026-12-17,EU,sat out,3,0,0.0,-10.85,red-folder news: EUR 15:15 Main Refinancing Rate; EUR 15:15 Monetary Policy Statement; EUR 15:45 ECB Press Conference
+2026-12-17,US,traded,2,0,0,0,no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed)

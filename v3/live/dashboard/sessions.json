@@ -408,5 +408,25 @@
     "pnl_eur": 0.0,
     "shadow_eur": 0.0,
     "reason": "red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m"
+  },
+  {
+    "date": "2026-12-17",
+    "session": "EU",
+    "status": "sat out",
+    "breakouts": 3.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": -10.85,
+    "reason": "red-folder news: EUR 15:15 Main Refinancing Rate; EUR 15:15 Monetary Policy Statement; EUR 15:45 ECB Press Conference"
+  },
+  {
+    "date": "2026-12-17",
+    "session": "US",
+    "status": "traded",
+    "breakouts": 2.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 0.0,
+    "reason": "no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed)"
   }
 ]

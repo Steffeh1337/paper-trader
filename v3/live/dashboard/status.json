@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-16T21:38:03Z",
-    "last_session": "2026-12-16",
+    "last_run_utc": "2026-12-17T21:38:15Z",
+    "last_session": "2026-12-17",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -13,13 +13,13 @@
     "fees_eur": 1.49,
     "cash_eur": 1936.6,
     "cash_usd": 0.0,
-    "news_today": "GBP 09:00 CPI y/y; USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m; NZD 23:45 GDP q/q",
-    "eu_switch_date": "2026-12-16",
+    "news_today": "AUD 02:30 Employment Change; AUD 02:30 Unemployment Rate; GBP 14:00 Monetary Policy Summary; GBP 14:00 MPC Official Bank Rate Votes; GBP 14:00 Official Bank Rate; EUR 15:15 Main Refinancing Rate; EUR 15:15 Monetary Policy Statement; EUR 15:45 ECB Press Conference",
+    "eu_switch_date": "2026-12-17",
     "eu_switch": "off",
-    "eu_why": "red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m",
-    "us_switch_date": "2026-12-16",
-    "us_switch": "off",
-    "us_why": "red-folder news: USD 15:30 Core Retail Sales m/m; USD 15:30 Retail Sales m/m",
+    "eu_why": "red-folder news: EUR 15:15 Main Refinancing Rate; EUR 15:15 Monetary Policy Statement; EUR 15:45 ECB Press Conference",
+    "us_switch_date": "2026-12-17",
+    "us_switch": "on",
+    "us_why": "no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed)",
     "eur_deposited": 2000
   }
 ]
