@@ -3,7 +3,7 @@
 on the DAX 40 and the Nasdaq-100 as CFDs (long and short), one EUR account. Paper only, never places orders.
 
 Once a day after 22:55 Romanian time (everything is flat by then):
-  news      no trading on a day with a high-impact (red folder) event: EUR or USD for the DAX, USD for
+  news      no trading on a day with a high-impact (red folder) event: EUR for the DAX, USD for
             the Nasdaq-100 (ForexFactory weekly calendar). A blocked day is still simulated as a reference.
   windows   Romanian time, entries only 10:15-16:15, 16:45-19:00, 20:00-21:30 (the DAX in all three, the
             Nasdaq-100 in the New York ones); the DAX HOD/LOD setup (high/low until 09:59) in 10:15-12:00.

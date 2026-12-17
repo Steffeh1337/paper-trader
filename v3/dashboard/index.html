@@ -82,7 +82,7 @@
     <dl class="pt-rules">
       <dt>Monthly deposit</dt><dd>€<span data-draw="monthly" data-source="status" data-field="monthly_eur" data-row="0">—</span> into the euro account</dd>
       <dt>Markets</dt><dd>DAX 40 (GER40 CFD) and Nasdaq-100 (US100 CFD), long and short, one position at a time per index</dd>
-      <dt>News filter</dt><dd>No trading on a day with a high-impact (red folder) event: EUR or USD news for the DAX, USD news for the Nasdaq-100. Today: <span data-draw="news" data-source="status" data-field="news_today" data-row="0">—</span></dd>
+      <dt>News filter</dt><dd>No trading on a day with a high-impact (red folder) event: EUR news for the DAX, USD news for the Nasdaq-100. Today: <span data-draw="news" data-source="status" data-field="news_today" data-row="0">—</span></dd>
       <dt>Windows</dt><dd>New entries only 10:15–16:15, 16:45–19:00 and 20:00–21:30 (the DAX in all three, the Nasdaq-100 in the New York ones). Pauses: the London open (09:45–10:15), the New York open (16:15–16:45) and the New York lunch (19:00–20:00).</dd>
       <dt>Liquidity</dt><dd>A sweep of the DAX high or low formed until 09:59 (10:15–12:00 only), the previous day's high or low, the day's high or low before the window, or a 5-minute swing high or low from the last two hours</dd>
       <dt>Confirmation</dt><dd>Within an hour of the sweep: a market structure shift (a close beyond the last swing point), a displacement bar (body at least 1.5× the average and 60% of its range) and a fair value gap, in any order</dd>
@@ -91,7 +91,7 @@
       <dt>Risk</dt><dd><span data-draw="risk" data-source="status" data-field="risk_per_trade" data-row="0">—</span> of the account at the stop per trade, at most <span data-draw="maxtrades" data-source="status" data-field="max_trades_per_session" data-row="0">—</span> trades per index a day, leverage at most 1:<span data-draw="lev" data-source="status" data-field="leverage" data-row="0">—</span></dd>
       <dt>16:15 rule</dt><dd>A position opened before 16:15 stays open only if it is at least +1R; otherwise it is closed at 16:15. Everything still open is closed at 22:55.</dd>
       <dt>Costs</dt><dd>The CFD spread on every trade. Fees paid so far (currency conversion): <span data-draw="fees" data-source="status" data-field="fees_eur" data-row="0">—</span></dd>
-      <dt>Data</dt><dd>OANDA practice CFD prices when connected; until then the DAX cash index from Yahoo (10:00–18:30 only, so no 09:59 high/low setup) and QQQ from Alpaca for the Nasdaq-100. ForexFactory calendar, ECB EUR/USD rate.</dd>
+      <dt>Data</dt><dd>OANDA practice CFD prices when connected; until then the DAX cash index from Yahoo (10:00–18:30 only, so no 09:59 high/low setup; when Yahoo refuses it, the DAX ETF EXS1.DE scaled to index points) and QQQ from Alpaca for the Nasdaq-100. ForexFactory calendar, ECB EUR/USD rate.</dd>
     </dl>
     <p class="pt-note">Paper only: no broker, no real money. Not financial advice.</p>
   </section>
