@@ -20,7 +20,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "deposits": [
     {
@@ -156,8 +157,8 @@
   ],
   "note": "us_shadow seeded from the backtest data (30-minute range, USD balance) for the 20 US sessions before the start",
   "eu_missing_today": 29,
-  "last_dax_close": 207.5,
-  "last_qqq_close": 667.54,
+  "last_dax_close": 209.85000610351562,
+  "last_qqq_close": 677.8,
   "eu_days": [
     "2026-11-18",
     "2026-11-19",
@@ -180,7 +181,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "us_days": [
     "2026-11-18",
@@ -203,18 +205,19 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "pending_qqq_eur": 0.0,
   "eu_today": {
-    "date": "2026-12-17",
-    "switch": "off",
-    "why": "red-folder news: EUR 15:15 Main Refinancing Rate; EUR 15:15 Monetary Policy Statement; EUR 15:45 ECB Press Conference"
+    "date": "2026-12-18",
+    "switch": "on",
+    "why": "no red-folder news; 1 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)"
   },
   "us_today": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "switch": "on",
-    "why": "no red-folder news; 2 setups. Data: Alpaca QQQ (no CFD feed)"
+    "why": "no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed)"
   },
   "qqq_prev_close": 633.92,
   "qqq_sma20": 666.8615,
@@ -233,7 +236,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
-  "dax_per_exs1": 121.378
+  "dax_per_exs1": 121.38
 }
