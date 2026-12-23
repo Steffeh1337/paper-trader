@@ -248,5 +248,15 @@
     "trades": 0.0,
     "cash_eur": 1936.6,
     "cash_usd": 0.0
+  },
+  {
+    "date": "2026-12-23",
+    "equity_eur": 1936.6,
+    "deposited_eur": 2000.0,
+    "dax_eur": 2037.81,
+    "nasdaq_eur": 2098.31,
+    "trades": 0.0,
+    "cash_eur": 1936.6,
+    "cash_usd": 0.0
   }
 ]

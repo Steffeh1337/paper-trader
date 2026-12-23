@@ -1,0 +1,4 @@
+2026-12-23 | account EUR 1936.60 | risk per trade EUR 19.37 | red-folder news: CAD 15:30 GDP m/m, USD 15:30 Core PCE Price Index m/m, USD 15:30 Final GDP q/q
+DAX 40 (GER40 CFD): traded. no red-folder news; 0 setups. Data: Yahoo EXS1.DE DAX ETF x 121.4 (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: approximate). 0 trades, P&L EUR +0.00
+Nasdaq-100 (US100 CFD): red-folder news: USD 15:30 Core PCE Price Index m/m; USD 15:30 Final GDP q/q -> sat out. 1 setups; it would have made EUR +0.00 per EUR 1,000. Data: Alpaca QQQ (no CFD feed)
+End of day: account EUR 1936.6 | deposited EUR 2000 | DAX EUR 2037.81 | Nasdaq-100 EUR 2098.31

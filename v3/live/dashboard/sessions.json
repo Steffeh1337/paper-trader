@@ -488,5 +488,25 @@
     "pnl_eur": 0.0,
     "shadow_eur": 0.0,
     "reason": "no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed)"
+  },
+  {
+    "date": "2026-12-23",
+    "session": "EU",
+    "status": "traded",
+    "breakouts": 0.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 0.0,
+    "reason": "no red-folder news; 0 setups. Data: Yahoo EXS1.DE DAX ETF x 121.4 (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: approximate)"
+  },
+  {
+    "date": "2026-12-23",
+    "session": "US",
+    "status": "sat out",
+    "breakouts": 1.0,
+    "trades": 0.0,
+    "pnl_eur": 0.0,
+    "shadow_eur": 0.0,
+    "reason": "red-folder news: USD 15:30 Core PCE Price Index m/m; USD 15:30 Final GDP q/q"
   }
 ]
