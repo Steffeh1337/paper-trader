@@ -508,5 +508,15 @@
     "pnl_eur": 0.0,
     "shadow_eur": 0.0,
     "reason": "red-folder news: USD 15:30 Core PCE Price Index m/m; USD 15:30 Final GDP q/q"
+  },
+  {
+    "date": "2026-12-24",
+    "session": "US",
+    "status": "traded",
+    "breakouts": 3.0,
+    "trades": 1.0,
+    "pnl_eur": 31.49,
+    "shadow_eur": 16.26,
+    "reason": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)"
   }
 ]

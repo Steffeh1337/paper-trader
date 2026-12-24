@@ -24,7 +24,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "deposits": [
     {
@@ -43,7 +44,7 @@
       "dax_price": 210.60000610351562
     }
   ],
-  "cash_eur": 1936.6,
+  "cash_eur": 1968.09,
   "cash_usd": 0.0,
   "dax_units": 9.40166520511655,
   "qqq_units": 3.308533503337009,
@@ -161,7 +162,7 @@
   "note": "us_shadow seeded from the backtest data (30-minute range, USD balance) for the 20 US sessions before the start",
   "eu_missing_today": 29,
   "last_dax_close": 216.75,
-  "last_qqq_close": 677.21,
+  "last_qqq_close": 679.83,
   "eu_days": [
     "2026-11-18",
     "2026-11-19",
@@ -188,7 +189,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "us_days": [
     "2026-11-18",
@@ -215,7 +217,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "pending_qqq_eur": 0.0,
   "eu_today": {
@@ -224,9 +227,9 @@
     "why": "no red-folder news; 0 setups. Data: Yahoo EXS1.DE DAX ETF x 121.4 (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: approximate)"
   },
   "us_today": {
-    "date": "2026-12-23",
-    "switch": "off",
-    "why": "red-folder news: USD 15:30 Core PCE Price Index m/m; USD 15:30 Final GDP q/q"
+    "date": "2026-12-24",
+    "switch": "on",
+    "why": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)"
   },
   "qqq_prev_close": 633.92,
   "qqq_sma20": 666.8615,
@@ -249,7 +252,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "dax_per_exs1": 121.369
 }

@@ -50,3 +50,4 @@ date,session,status,breakouts,trades,pnl_eur,shadow_eur,reason
 2026-12-22,US,traded,0,0,0,0,no red-folder news; 0 setups. Data: Alpaca QQQ (no CFD feed)
 2026-12-23,EU,traded,0,0,0,0,"no red-folder news; 0 setups. Data: Yahoo EXS1.DE DAX ETF x 121.4 (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: approximate)"
 2026-12-23,US,sat out,1,0,0.0,0,red-folder news: USD 15:30 Core PCE Price Index m/m; USD 15:30 Final GDP q/q
+2026-12-24,US,traded,3,1,31.49,16.26,no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)

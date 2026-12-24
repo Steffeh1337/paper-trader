@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-23T21:40:43Z",
-    "last_session": "2026-12-23",
+    "last_run_utc": "2026-12-24T21:38:23Z",
+    "last_session": "2026-12-24",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -11,15 +11,15 @@
     "leverage": 20,
     "fx_fee": 0.0015,
     "fees_eur": 1.49,
-    "cash_eur": 1936.6,
+    "cash_eur": 1968.09,
     "cash_usd": 0.0,
-    "news_today": "CAD 15:30 GDP m/m; USD 15:30 Core PCE Price Index m/m; USD 15:30 Final GDP q/q",
+    "news_today": "JPY 05:44 BOJ Gov Ueda Speaks",
     "eu_switch_date": "2026-12-23",
     "eu_switch": "on",
     "eu_why": "no red-folder news; 0 setups. Data: Yahoo EXS1.DE DAX ETF x 121.4 (^GDAXI refused; ETF 10:00-18:30, bars without trades filled flat: approximate)",
-    "us_switch_date": "2026-12-23",
-    "us_switch": "off",
-    "us_why": "red-folder news: USD 15:30 Core PCE Price Index m/m; USD 15:30 Final GDP q/q",
+    "us_switch_date": "2026-12-24",
+    "us_switch": "on",
+    "us_why": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)",
     "eur_deposited": 2000
   }
 ]
