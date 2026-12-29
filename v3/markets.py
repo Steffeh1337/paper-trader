@@ -88,6 +88,15 @@ def yahoo_dax_ro(rng="5d"):
     return {d: [r[:5] for r in rows] for d, rows in C.yahoo_bars(res, C.RO).items()}
 
 
+# NYSE 1:00 p.m. (New York) early closes: bars after it are after-hours trading, not the regular session
+US_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}
+
+
+def us_close_ny(day):
+    """The regular-session close in New York time on this day: 13:00 on an early close, else 16:00."""
+    return "13:00" if day.isoformat() in US_EARLY_CLOSE else "16:00"
+
+
 DAX_PER_EXS1 = 121.4   # DAX points per EUR of EXS1.DE (an accumulating DAX ETF), seeded from 2-3 Dec 2026 prices
 
 

@@ -1,6 +1,6 @@
 [
   {
-    "last_run_utc": "2026-12-29T21:44:18Z",
+    "last_run_utc": "2026-12-29T22:52:49Z",
     "last_session": "2026-12-29",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
@@ -11,7 +11,7 @@
     "leverage": 20,
     "fx_fee": 0.0015,
     "fees_eur": 1.49,
-    "cash_eur": 1966.3,
+    "cash_eur": 1953.2,
     "cash_usd": 0.0,
     "news_today": "none",
     "eu_switch_date": "2026-12-29",

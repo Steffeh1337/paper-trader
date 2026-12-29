@@ -104,6 +104,10 @@ def get_bars(inst, rules, day, etf_res=None, state=None):
         data = M.alpaca_ro(I["alpaca"], (day - dt.timedelta(days=7)).isoformat(), (day + dt.timedelta(days=1)).isoformat())
         src = "Alpaca QQQ (no CFD feed)"
         cfg = M.cfg(rules, inst, "alpaca")
+        if day.isoformat() in data and M.us_close_ny(day) != "16:00":     # early close: nothing after the bell
+            cut = V2.ny_to_ro(day, M.us_close_ny(day))
+            data[day.isoformat()] = [b for b in data[day.isoformat()] if b[0] < cut]
+            src += "; early close %s Romanian time" % cut
     days = sorted(d for d in data if d <= day.isoformat())
     if not days or days[-1] != day.isoformat():
         return None, None, src, cfg
@@ -127,7 +131,7 @@ def run(day):
     etf_res = C.yahoo("EXS1.DE", "5d", pause=5.0, tries=5)
     etf = C.yahoo_bars(etf_res, C.RO).get(day.isoformat()) if etf_res else None
     qqq = M.alpaca_ro("QQQ", day.isoformat(), (day + dt.timedelta(days=1)).isoformat()).get(day.isoformat(), [])
-    qqq_reg = [b for b in qqq if V2.ny_to_ro(day, "09:30") <= b[0] < V2.ny_to_ro(day, "16:00")]
+    qqq_reg = [b for b in qqq if V2.ny_to_ro(day, "09:30") <= b[0] < V2.ny_to_ro(day, M.us_close_ny(day))]
     # a refused Yahoo download is not a holiday: then the DAX price data itself decides
     open_mkt = {"DAX": bool(etf) or etf_res is None, "NAS": len(qqq_reg) >= 30}
     if not any(open_mkt.values()):

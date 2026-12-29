@@ -3,3 +3,4 @@ DAX 40 (GER40 CFD): closed today.
 Nasdaq-100 (US100 CFD): traded. no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed). 1 trades, P&L EUR +31.49
   US 18:50 NAS short 14.9038 @ 682.11 -> 20:10 679.83 (flat by close) +1.63R  EUR +31.49   [swing high 17:10 swept 18:10, MSS 18:40, FVG 18:40]
 End of day: account EUR 1968.09 | deposited EUR 2000 | DAX EUR 2037.81 | Nasdaq-100 EUR 2103.08
+2026-12-29 correction: NAS short closed at the 13:00 New York early close (19:55 bar, 680.77): +0.95R, EUR +18.39 instead of +31.49 (after-hours 20:10 price). Account and benchmark corrected.

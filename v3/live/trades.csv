@@ -35,7 +35,7 @@ date,session,symbol,currency,qty,entry_time,entry,stop,target,exit_time,exit,out
 2026-12-07,US,NAS,points,10.8431,20:20,643.26,641.29,647.22,22:55,643.39,flat by close,1.14,1.05,0.05,long,"day's low before 20:00 swept 20:00, MSS 20:10, FVG 20:10"
 2026-12-08,US,NAS,points,16.0019,21:25,649.3,647.97,651.98,21:35,647.97,stop,-21.77,-20.07,-1.01,long,"swing low 20:05 swept 20:20, MSS 21:05, FVG 21:05"
 2026-12-11,EU,DAX,points,0.3033,17:30,25138.55,25203.08,25009.49,17:50,25203.08,stop,-20.02,-20.02,-1.02,short,"swing high 15:55 swept 16:10, MSS 16:55, FVG 16:55"
-2026-12-24,US,NAS,points,14.9038,18:50,682.11,683.5,679.33,20:10,679.83,flat by close,33.68,31.49,1.63,short,"swing high 17:10 swept 18:10, MSS 18:40, FVG 18:40"
+2026-12-24,US,NAS,points,14.9038,18:50,682.11,683.5,679.33,19:55,680.77,flat by close,19.67,18.39,0.95,short,"swing high 17:10 swept 18:10, MSS 18:40, FVG 18:40"
 2026-12-29,EU,DAX,points,0.7401,14:55,26473.71,26447.12,26526.89,15:40,26447.12,stop,-20.79,-20.79,-1.06,long,"swing low 13:50 swept 14:15, MSS 14:45, FVG 14:45"
 2026-12-29,US,NAS,points,23.5762,17:50,678.15,677.26,679.93,18:05,677.26,stop,-21.45,-20.12,-1.02,long,"swing low 15:15 swept 17:20, MSS 17:35, FVG 17:25"
 2026-12-29,US,NAS,points,12.7944,18:15,677.6,679.24,674.32,20:35,674.32,target,41.71,39.12,1.99,short,"swing high 16:55 swept 17:15, MSS 18:10, FVG 18:05"

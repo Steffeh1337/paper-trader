@@ -515,8 +515,8 @@
     "status": "traded",
     "breakouts": 3.0,
     "trades": 1.0,
-    "pnl_eur": 31.49,
-    "shadow_eur": 16.26,
+    "pnl_eur": 18.39,
+    "shadow_eur": 9.5,
     "reason": "no red-folder news; 3 setups. Data: Alpaca QQQ (no CFD feed)"
   },
   {
