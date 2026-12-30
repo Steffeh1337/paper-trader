@@ -1,7 +1,4 @@
-2026-12-29 | account EUR 1968.09 | risk per trade EUR 19.68 | red-folder news: none
-DAX 40 (GER40 CFD): traded. no red-folder news; 4 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30). 1 trades, P&L EUR -20.79
-  EU 14:55 DAX long 0.7401 @ 26473.71 -> 15:40 26447.12 (stop) -1.06R  EUR -20.79   [swing low 13:50 swept 14:15, MSS 14:45, FVG 14:45]
-Nasdaq-100 (US100 CFD): traded. no red-folder news; 4 setups. Data: Alpaca QQQ (no CFD feed). 2 trades, P&L EUR +19.00
-  US 17:50 NAS long 23.5762 @ 678.15 -> 18:05 677.26 (stop) -1.02R  EUR -20.12   [swing low 15:15 swept 17:20, MSS 17:35, FVG 17:25]
-  US 18:15 NAS short 12.7944 @ 677.6 -> 20:35 674.32 (target) +1.99R  EUR +39.12   [swing high 16:55 swept 17:15, MSS 18:10, FVG 18:05]
-End of day: account EUR 1966.3 | deposited EUR 2000 | DAX EUR 2051.91 | Nasdaq-100 EUR 2093.64
+2026-12-30 | account EUR 1953.20 | risk per trade EUR 19.53 | red-folder news: USD 21:00 FOMC Meeting Minutes
+DAX 40 (GER40 CFD): traded. no red-folder news; 0 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30). 0 trades, P&L EUR +0.00
+Nasdaq-100 (US100 CFD): red-folder news: USD 21:00 FOMC Meeting Minutes -> sat out. 0 setups; it would have made EUR +0.00 per EUR 1,000. Data: Alpaca QQQ (no CFD feed)
+End of day: account EUR 1953.2 | deposited EUR 2000 | DAX EUR 2051.91 | Nasdaq-100 EUR 2090.31

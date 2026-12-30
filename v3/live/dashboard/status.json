@@ -1,7 +1,7 @@
 [
   {
-    "last_run_utc": "2026-12-29T22:52:49Z",
-    "last_session": "2026-12-29",
+    "last_run_utc": "2026-12-30T21:45:39Z",
+    "last_session": "2026-12-30",
     "strategy": "ICT smart money (v3)",
     "strategy_since": "2026-11-30",
     "monthly_eur": 1000,
@@ -13,13 +13,13 @@
     "fees_eur": 1.49,
     "cash_eur": 1953.2,
     "cash_usd": 0.0,
-    "news_today": "none",
-    "eu_switch_date": "2026-12-29",
+    "news_today": "USD 21:00 FOMC Meeting Minutes",
+    "eu_switch_date": "2026-12-30",
     "eu_switch": "on",
-    "eu_why": "no red-folder news; 4 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)",
-    "us_switch_date": "2026-12-29",
-    "us_switch": "on",
-    "us_why": "no red-folder news; 4 setups. Data: Alpaca QQQ (no CFD feed)",
+    "eu_why": "no red-folder news; 0 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)",
+    "us_switch_date": "2026-12-30",
+    "us_switch": "off",
+    "us_why": "red-folder news: USD 21:00 FOMC Meeting Minutes",
     "eur_deposited": 2000
   }
 ]
