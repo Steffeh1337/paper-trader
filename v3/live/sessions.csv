@@ -57,3 +57,4 @@ date,session,status,breakouts,trades,pnl_eur,shadow_eur,reason
 2026-12-29,US,traded,4,2,19.0,9.66,no red-folder news; 4 setups. Data: Alpaca QQQ (no CFD feed)
 2026-12-30,EU,traded,0,0,0,0,"no red-folder news; 0 setups. Data: Yahoo ^GDAXI cash index 10:00-18:30 (no CFD feed: no 09:59 HOD/LOD, nothing after 18:30)"
 2026-12-30,US,sat out,0,0,0.0,0,red-folder news: USD 21:00 FOMC Meeting Minutes
+2026-12-31,US,traded,1,0,0,0,no red-folder news; 1 setups. Data: Alpaca QQQ (no CFD feed)
